@@ -10,6 +10,8 @@ nav_order: 4
 
 
 ## International conferences  
+[18]  2027.02: "Dust in Galaxies at z=10-15: Attenuation and Re-emission Predictions from the FirstLight Simulations", [Forging Light: Interpreting Observations of High-Redshift Galaxies with Theoretical Models and Simulations](https://www.forging-light.com/), Grindelwald, Switzerland  
+
 [17]  2026.03: "Formation of [O III]-Bright Clumpy Galaxies at z > 6 in Cosmological Zoom-in Simulations", [Tokyo JWST conference 2026, Towards the Full Bloom of First Star, Galaxy, and Black Hole Formation Exploration](http://cos.icrr.u-tokyo.ac.jp/conference/tokyojwst2026/), Tokyo, Japan  
 
 [16*] 2026.03: "Synergies between JWST and ALMA: Unveiling Galaxy Dynamics and ISM Physics in the Early Universe", [Star Forming Galaxies in the Reionization Epoch: ALMA-Driven Studies with the Aid of JWST](https://sites.google.com/view/ishigaki-alma-2026/home), Okinawa, Japan  
@@ -56,6 +58,8 @@ Resceu Summer School 2022, online
 Resceu Summer School 2021, online
 
 ## Domestic conferences  
+[16*] 2026.12: "From Simulated Galaxies to HWO Observables", Workshop on Future Science with NASA's Habitable Worlds Observatory (HWO), Atami, Shizuoka  
+
 [15] 2026.03: "Clump-scale dust attenuation and re-emission in EoR galaxies from simulations", ASJ (The Astronomical Society of Japan) Spring Annual Meeting 2026, Kyoto Sangyo University, Kyoto  
 
 [14] 2025.09: "The Origin of [O III]/[C II] Ratios in High-Redshift Galaxies Probed by High-Resolution Radiative Transfer Simulations", ASJ (The Astronomical Society of Japan) Autumn Annual Meeting 2025, KAIKYO MESSE SHIMONOSEKI, Yamaguchi  
@@ -93,10 +97,14 @@ ASJ (The Astronomical Society of Japan) Autumn Annual Meeting 2021, online
 [2] 2021.09: "The formation of Supersonically Induced Gas Objects (SIGOs) with H2 chemistry",  
 [Symposium for Metal Poor Universe 2021](https://sites.google.com/view/metal-poor-universe-2021/ホーム-home), online
 
-[1] 2021.08: "Supersonically Induced Gas Objecs via relative velocities between baryon and dark matter",  
+[1] 2021.08: "Supersonically Induced Gas Objects via relative velocities between baryon and dark matter",  
 [51th astronomical meeting for young researchers](https://astro-wakate.sakura.ne.jp/ss2021/), online
 
 ## Seminar  
+[23]   2026.12: "Dust in Galaxies at z =10−15: Attenuation and Re-emission Predictions from the FirstLight Simulations", CCA-NY area galaxy seminar, Flatiron Institute  
+
+[22*]  2026.11: "Morphology, ISM, and Dust in Galaxies within the First Billion Years: Insights from Cosmological Zoom-in Simulations", The Space Telescope Science Institute, Baltimore  
+
 [21*]  2026.09: "ISM Physics in the First Billion Years:  Bridging Cosmological Zoom-in Simulations  with JWST/ALMA Observations", AMNH Astro Seminar, American Museum of Natural History, New York  
 
 [20*]  2026.08: "The ISM and Dust of High-redshift Galaxies: Predictions from Cosmological Zoom-in Simulations", FLASH talk, NOIRLab, Tucson  
@@ -129,7 +137,7 @@ Insights from FirstLight simulations and JWST & ALMA", invited seminar talk, Uni
 
 [8] 2024.08: "Overview of galaxy formation simulations and a review of latest studies on high-z galaxies", seminar talk, ELPIS+JWST Hack Days 2024, Yamanashi, Japan  
 
-[7] 2024.07: "Galaxy formation and evolution in the early universe using numerical simulations", seminar talk, JSR corporation, Online  
+[7] 2024.07: "Galaxy formation and evolution in the early universe using numerical simulations", seminar talk, JSR Corporation, Online  
 
 [6] 2024.04: "Physical properties and Inner structures of high-redshift galaxies (z > 6) using zoom-in simulations", seminar talk, Scuola Normale Superiore, Italy    
 
