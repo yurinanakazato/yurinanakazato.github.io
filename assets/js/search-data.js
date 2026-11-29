@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "updated April 2026. Click the right icon for pdf version.",
+          description: "updated November 2026. Click the right icon for pdf version.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -480,6 +480,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-my-new-first-author-paper-is-now-available-on-arxiv-nakazato-et-al-2026c-in-this-work-we-investigate-dust-growth-and-grain-size-distributions-in-galaxies-at-z-10-15-and-compare-the-predicted-dust-attenuation-and-re-emission-properties-with-jwst-and-alma-observations",
           title: 'My new first-author paper is now available on ArXiv (Nakazato et al. 2026c)!...',
+          description: "",
+          section: "News",},{id: "news-i-visited-the-space-telescope-science-institute-stsci-and-gave-a-seminar",
+          title: 'I visited the Space Telescope Science Institute (STScI) and gave a seminar.',
           description: "",
           section: "News",},{id: "projects-modeling-of-hii-regions-and-chemical-evolution",
           title: 'Modeling of HII regions and chemical evolution',

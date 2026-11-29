@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-履歴書",
           title: "履歴書",
-          description: "updated October 2025.",
+          description: "updated November 2026.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -480,6 +480,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-主著論文-nakazato-et-al-2026c-を投稿しました-赤方偏移z-10-15のシミュレーション銀河を対象に-複数のダスト成長モデルと粒径分布モデルを組み合わせ-予測されるダストによる減光および再放射の特性を-jwstとalmaの観測結果と比較しました",
           title: '主著論文(Nakazato et al. 2026c)を投稿しました。 赤方偏移z= 10–15のシミュレーション銀河を対象に、複数のダスト成長モデルと粒径分布モデルを組み合わせ、予測されるダストによる減光および再放射の特性を、JWSTとALMAの観測結果と比較しました。',
+          description: "",
+          section: "News",},{id: "news-the-space-telescope-science-institute-stsci-を訪問し-セミナートークを行いました",
+          title: 'The Space Telescope Science Institute (STScI)を訪問し、セミナートークを行いました。',
           description: "",
           section: "News",},{id: "projects-再電離期の星形成銀河からの輝線放射の計算",
           title: '再電離期の星形成銀河からの輝線放射の計算',
